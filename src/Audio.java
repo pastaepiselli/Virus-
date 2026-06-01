@@ -21,7 +21,7 @@ public class Audio {
 
     public void play() {
         clip.start();
-        clip.start();
+
     }
 
     public void stop() throws IOException {
